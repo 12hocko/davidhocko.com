@@ -1,0 +1,78 @@
+---
+import Base from '../../layouts/Base.astro';
+import CaseHead from '../../components/CaseHead.astro';
+import Row from '../../components/Row.astro';
+import Img from '../../components/Img.astro';
+import NextProject from '../../components/NextProject.astro';
+import ProjectFacts from '../../components/ProjectFacts.astro';
+---
+<Base
+  title="PDRN set · Dávid Hocko"
+  description="Visuals, packaging and a premium gift box for the new ASANTE club range with PDRN and peptides."
+  active="praca"
+>
+  <CaseHead
+    title='PDRN set: five products in one premium box'
+    intro="Packaging and launch of the new ASANTE club range with PDRN and peptides: cleansing gel, facial toner, serum, day cream and night cream in one set."
+    hero="pdrn/slide-1"
+    heroAlt="ASANTE PDRN products with large PDRN lettering"
+    vt="hero-pdrn"
+  />
+
+  <section class="wrap mt-16 md:mt-20">
+    <div class="row">
+      <h2 class="t-section m-0">Context</h2>
+      <div class="min-w-0"><p class="t-lead m-0">The PDRN set responded to a current skincare trend. PDRN is a popular ingredient derived from salmon DNA, and the set combines it with peptides for skin regeneration. I designed the look of the new range, the packaging for five products and the gift box they are sold in together.</p></div>
+    </div>
+    <figure class="m-0 mt-8 md:mt-10">
+      <Img id="pdrn/slide-4" alt="PDRN products in a pink setting" sizes="(max-width: 1360px) 100vw, 1280px" />
+    </figure>
+  </section>
+
+
+  <section class="wrap mt-16 md:mt-20">
+    <div class="border-t border-line pt-6">
+      <h2 class="t-section m-0 mb-12">Applications</h2>
+      <figure class="m-0">
+        <Img id="pdrn/slide-2" alt="PDRN set launch visual" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+      <figure class="m-0 mt-3">
+        <Img id="pdrn/slide-8" alt="PDRN packaging and products" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+      <figure class="m-0 mt-3">
+        <Img id="pdrn/slide-5" alt="PDRN campaign visual “Novinky” (New arrivals) with capsules" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+      <figure class="m-0 mt-3">
+        <Img id="pdrn/slide-6" alt="PDRN product visuals: serum, toner, gel and night cream" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+      <figure class="m-0 mt-3">
+        <Img id="pdrn/slide-7" alt="PDRN bounce ball serum" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+      <figure class="m-0 mt-3">
+        <Img id="pdrn/slide-3" alt="Overview of the PDRN range" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap mt-16 md:mt-20">
+    <div class="row">
+      <h2 class="t-section m-0">Gift set and print-ready<br />packaging</h2>
+      <div class="min-w-0"><p class="t-lead m-0">Five products in one box make up a complete routine: cleansing gel, facial toner, serum, day cream and night cream. I prepared the print files for the box and for the individual cream, gel and toner cartons.</p></div>
+    </div>
+    <figure class="m-0 mt-8 md:mt-10">
+      <Img id="pdrn/keylines-1" alt="Die-line of the PDRN gift box, front" sizes="(max-width: 1360px) 100vw, 1280px" />
+    </figure>
+    <figure class="m-0 mt-3">
+      <Img id="pdrn/keylines-2" alt="Die-lines of the cream, gel and toner cartons" sizes="(max-width: 1360px) 100vw, 1280px" />
+    </figure>
+  </section>
+
+  <ProjectFacts facts={[
+      { label: 'Period', value: '2026' },
+      { label: 'Role', value: 'Brand Designer' },
+      { label: 'Scope', value: 'Packaging and gift box design, print files, launch visuals, product presentation' },
+      { label: 'Formats', value: 'Gift box, cartons for the creams, serum, gel and toner' },
+  ]} />
+
+  <NextProject href="swiss-re.html" title="Swiss Re" line="Internal campaigns for global teams" image="swiss/6" alt="Swiss Re visual about hybrid collaboration in Microsoft Teams" vt="hero-swiss" />
+</Base>

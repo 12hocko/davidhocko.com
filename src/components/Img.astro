@@ -20,8 +20,8 @@ const { id, alt, sizes = '100vw', class: cls = '', ratio, position = 'center', v
 const im = (images as Record<string, { w: number; h: number; srcs: { w: number; src: string }[] }>)[id];
 if (!im) throw new Error(`Missing image: ${id}`);
 
-const srcset = im.srcs.map((s) => `${s.src} ${s.w}w`).join(', ');
-const fallback = im.srcs[Math.min(1, im.srcs.length - 1)].src;
+const srcset = im.srcs.map((s) => `/${s.src} ${s.w}w`).join(', ');
+const fallback = '/' + im.srcs[Math.min(1, im.srcs.length - 1)].src;
 const ar = ratio ?? `${im.w} / ${im.h}`;
 const style = `${fill ? '' : `aspect-ratio: ${ar};`}${vt ? ` view-transition-name: ${vt};` : ''}`;
 ---

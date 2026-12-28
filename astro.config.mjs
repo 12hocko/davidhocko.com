@@ -7,7 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://davidhocko.com',
   build: {
-    format: 'file',
+    format: 'preserve',
     inlineStylesheets: 'always',
   },
   vite: {

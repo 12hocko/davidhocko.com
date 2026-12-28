@@ -1,11 +1,13 @@
 ---
 import Row from './Row.astro';
+import { langOf } from '../i18n/lang';
 
 interface Fact { label: string; value: string }
 interface Props { facts: Fact[] }
 const { facts } = Astro.props;
+const en = langOf(Astro.url) === 'en';
 ---
-<Row label="O projekte" class="mt-16 md:mt-20">
+<Row label={en ? 'About the project' : 'O projekte'} class="mt-16 md:mt-20">
   <dl class="m-0 grid gap-x-6 gap-y-8 sm:grid-cols-2">
     {facts.map((f) => (
       <div>

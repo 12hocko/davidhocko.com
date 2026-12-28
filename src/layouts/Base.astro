@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import motion from '../scripts/motion.js?raw';
 import bgfx from '../scripts/bgfx.js?raw';
+import { langOf, alternates } from '../i18n/lang';
 
 interface Props {
   title: string;
@@ -15,12 +16,13 @@ interface Props {
 }
 const { title, description, active, bigFooter = true, warmHeader = true, noindex = false } = Astro.props;
 // Canonical address on davidhocko.com: "/" for the homepage, "/name.html" for the rest.
-const path = Astro.url.pathname.replace(/\/index(\.html)?$/, '/').replace(/^(\/[^/.]+)$/, '$1.html');
-const canonical = new URL(path, Astro.site).href;
+const lang = langOf(Astro.url);
+const alt = alternates(Astro.url);
+const canonical = new URL(alt[lang], Astro.site).href;
 const shareImage = new URL('/og.jpg', Astro.site).href;
 ---
 <!doctype html>
-<html lang="sk">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -29,8 +31,12 @@ const shareImage = new URL('/og.jpg', Astro.site).href;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    {!noindex && <link rel="alternate" hreflang="sk" href={new URL(alt.sk, Astro.site).href} />}
+    {!noindex && <link rel="alternate" hreflang="en" href={new URL(alt.en, Astro.site).href} />}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={new URL(alt.en, Astro.site).href} />}
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="sk_SK" />
+    <meta property="og:locale" content={lang === 'en' ? 'en_GB' : 'sk_SK'} />
+    {!noindex && <meta property="og:locale:alternate" content={lang === 'en' ? 'sk_SK' : 'en_GB'} />}
     <meta property="og:site_name" content="Dávid Hocko" />
     {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={shareImage} />
@@ -56,12 +62,12 @@ const shareImage = new URL('/og.jpg', Astro.site).href;
         addEventListener('pageshow', function (e) { if (e.persisted) { moved = false; toTop(true); } });
       })();
     </script>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="preload" href="fonts/zalando-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="fonts/ZalandoSansExpanded-Black.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/zalando-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/ZalandoSansExpanded-Black.woff2" as="font" type="font/woff2" crossorigin />
   </head>
   <body>
-    <Header active={active} warm={warmHeader} />
+    <Header active={active} warm={warmHeader} switchTo={noindex ? undefined : alt[lang === 'en' ? 'sk' : 'en']} />
     <main>
       <slot />
     </main>

@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import Arrow from '../../components/Arrow.astro';
+import Img from '../../components/Img.astro';
+import CaseHead from '../../components/CaseHead.astro';
+import Row from '../../components/Row.astro';
+import NextProject from '../../components/NextProject.astro';
+import ProjectFacts from '../../components/ProjectFacts.astro';
+---
+<Base
+  title="Zen Flow · Dávid Hocko"
+  description="A clearer website for a Bratislava yoga studio, with integrated class booking."
+  active="praca"
+>
+  <CaseHead
+    title="Zen Flow: a clearer website for a yoga studio in Bratislava"
+    intro="Zen Flow, a studio at Račianske mýto in Bratislava, offers yoga classes, gong meditation, sound therapy and workshops."
+    hero="zen/1"
+    heroAlt="Zen Flow website pages on desktop"
+    vt="hero-zen"
+  />
+
+  <Row label="Context" class="mt-16 md:mt-20">
+    <p class="t-lead m-0">The old website had an unclear structure and no visual identity. I designed a new layout and wrote the copy. I launched the site on Wix with integrated booking, so visitors can quickly find and book a class.</p>
+  </Row>
+
+  <section class="wrap mt-16 md:mt-20">
+    <div class="border-t border-line pt-6">
+      <h2 class="t-section m-0 mb-12">Applications</h2>
+      <figure class="m-0">
+        <Img id="zen/2" alt="About the studio page on the Zen Flow website" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+      <figure class="m-0 mt-3">
+        <Img id="zen/3" alt="Mobile version of the Zen Flow website" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+      <figure class="m-0 mt-3">
+        <Img id="zen/4" alt="More sections of the Zen Flow website: benefits, gallery, contact" sizes="(max-width: 1360px) 100vw, 1280px" />
+      </figure>
+    </div>
+  </section>
+
+  <ProjectFacts facts={[
+      { label: 'Period', value: '2025, freelance project' },
+      { label: 'Role', value: 'Web Designer' },
+  ]}>
+    <div><dt class="lab mb-2.5">Live website</dt><dd class="m-0 t-body"><a class="ulink" href="https://zenflow.sk" rel="noopener">zenflow.sk<Arrow dir="out" /></a></dd></div>
+  </ProjectFacts>
+
+  <NextProject href="asante-club.html" title="ASANTE club" line="A skincare brand from scratch to shelf" image="asante/cover" alt="Three models wearing ASANTE club face masks" vt="hero-asante" />
+</Base>

@@ -188,15 +188,16 @@
   lb.className = 'lb';
   lb.setAttribute('role', 'dialog');
   lb.setAttribute('aria-modal', 'true');
-  lb.setAttribute('aria-label', 'Galéria obrázkov');
+  const T = (sk, en) => (document.documentElement.lang === 'en' ? en : sk);
+  lb.setAttribute('aria-label', T('Galéria obrázkov', 'Image gallery'));
   lb.hidden = true;
   lb.innerHTML = `
     <div class="lb-bg"></div>
     <img class="lb-img" alt="" draggable="false">
     <div class="lb-bar"><span class="lb-count"></span><p class="lb-cap"></p></div>
-    <button type="button" class="lb-btn lb-close" aria-label="Zavrieť">${svg('<path d="M6 6l12 12M18 6L6 18"/>')}</button>
-    <button type="button" class="lb-btn lb-prev" aria-label="Predchádzajúci obrázok">${svg('<path d="M19 12H5M11 6l-6 6 6 6"/>')}</button>
-    <button type="button" class="lb-btn lb-next" aria-label="Ďalší obrázok">${svg('<path d="M5 12h14M13 6l6 6-6 6"/>')}</button>`;
+    <button type="button" class="lb-btn lb-close" aria-label="${T('Zavrieť', 'Close')}">${svg('<path d="M6 6l12 12M18 6L6 18"/>')}</button>
+    <button type="button" class="lb-btn lb-prev" aria-label="${T('Predchádzajúci obrázok', 'Previous image')}">${svg('<path d="M19 12H5M11 6l-6 6 6 6"/>')}</button>
+    <button type="button" class="lb-btn lb-next" aria-label="${T('Ďalší obrázok', 'Next image')}">${svg('<path d="M5 12h14M13 6l6 6-6 6"/>')}</button>`;
   document.body.appendChild(lb);
   const big = lb.querySelector('.lb-img');
   const count = lb.querySelector('.lb-count');
@@ -299,7 +300,7 @@
     f.classList.add('lb-trigger');
     f.tabIndex = 0;
     f.setAttribute('role', 'button');
-    f.setAttribute('aria-label', `Zväčšiť obrázok: ${im.alt}`);
+    f.setAttribute('aria-label', `${T('Zväčšiť obrázok', 'Enlarge image')}: ${im.alt}`);
     f.addEventListener('click', () => open(i));
     f.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
   });
