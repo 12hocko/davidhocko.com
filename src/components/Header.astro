@@ -1,26 +1,20 @@
 ---
-import { langOf, cv } from '../i18n/lang';
-
-interface Props { active?: 'praca' | 'o-mne'; warm?: boolean; switchTo?: string }
-const { active, warm = false, switchTo } = Astro.props;
-const lang = langOf(Astro.url);
-const en = lang === 'en';
-const home = en ? '/en/' : '/';
+interface Props { active?: 'work' | 'about'; warm?: boolean }
+const { active, warm = false } = Astro.props;
 const nav = [
-  { key: 'praca', label: en ? 'Work' : 'Práca', href: en ? '/en/#work' : '/#praca' },
-  { key: 'o-mne', label: en ? 'About' : 'O mne', href: en ? '/en/about.html' : '/o-mne.html' },
-  { key: 'cv', label: 'CV', href: cv[lang], blank: true },
+  { key: 'work', label: 'Work', href: '/#work' },
+  { key: 'about', label: 'About', href: '/about.html' },
+  { key: 'cv', label: 'CV', href: '/David-Hocko-CV.pdf', blank: true },
 ];
 ---
 <header class:list={[warm && 'bg-warm']}>
   <div class="wrap">
     <div class:list={['flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-6 text-[15px]', !warm && 'border-b border-line']}>
-      <a href={home} class="hit name-display text-[15px] leading-none" aria-label={en ? 'Dávid Hocko, home' : 'Dávid Hocko, domov'}>Dávid Hocko</a>
-      <nav class="flex items-center gap-5 md:gap-7" aria-label={en ? 'Main navigation' : 'Hlavná navigácia'}>
+      <a href="/" class="hit name-display text-[15px] leading-none" aria-label="Dávid Hocko, home">Dávid Hocko</a>
+      <nav class="flex items-center gap-6 md:gap-7" aria-label="Main navigation">
         {nav.map((n) => (
           <a href={n.href} target={n.blank ? '_blank' : undefined} rel={n.blank ? 'noopener' : undefined} class="hit ulink navlink" aria-current={active === n.key ? 'page' : undefined}>{n.label}</a>
         ))}
-        {switchTo && <a href={switchTo} hreflang={en ? 'sk' : 'en'} lang={en ? 'sk' : 'en'} class="hit ulink navlink" aria-label={en ? 'Slovenská verzia' : 'English version'}>{en ? 'SK' : 'EN'}</a>}
       </nav>
     </div>
   </div>

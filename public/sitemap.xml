@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://davidhocko.com/</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/"/></url>
-  <url><loc>https://davidhocko.com/en/</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/"/></url>
-  <url><loc>https://davidhocko.com/o-mne.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/o-mne.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/about.html"/></url>
-  <url><loc>https://davidhocko.com/en/about.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/o-mne.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/about.html"/></url>
-  <url><loc>https://davidhocko.com/asante-club.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/asante-club.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/asante-club.html"/></url>
-  <url><loc>https://davidhocko.com/en/asante-club.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/asante-club.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/asante-club.html"/></url>
-  <url><loc>https://davidhocko.com/pdrn-set.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/pdrn-set.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/pdrn-set.html"/></url>
-  <url><loc>https://davidhocko.com/en/pdrn-set.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/pdrn-set.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/pdrn-set.html"/></url>
-  <url><loc>https://davidhocko.com/swiss-re.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/swiss-re.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/swiss-re.html"/></url>
-  <url><loc>https://davidhocko.com/en/swiss-re.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/swiss-re.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/swiss-re.html"/></url>
-  <url><loc>https://davidhocko.com/zen-flow.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/zen-flow.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/zen-flow.html"/></url>
-  <url><loc>https://davidhocko.com/en/zen-flow.html</loc><xhtml:link rel="alternate" hreflang="sk" href="https://davidhocko.com/zen-flow.html"/><xhtml:link rel="alternate" hreflang="en" href="https://davidhocko.com/en/zen-flow.html"/></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://davidhocko.com/</loc></url>
+  <url><loc>https://davidhocko.com/about.html</loc></url>
+  <url><loc>https://davidhocko.com/asante-club.html</loc></url>
+  <url><loc>https://davidhocko.com/pdrn-set.html</loc></url>
+  <url><loc>https://davidhocko.com/swiss-re.html</loc></url>
+  <url><loc>https://davidhocko.com/zen-flow.html</loc></url>
 </urlset>

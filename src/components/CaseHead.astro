@@ -1,7 +1,6 @@
 ---
 import Img from './Img.astro';
 import Arrow from './Arrow.astro';
-import { langOf } from '../i18n/lang';
 
 interface Fact { label: string; value: string }
 interface Props {
@@ -14,11 +13,10 @@ interface Props {
   vt: string;
 }
 const { kicker, title, intro, facts, hero, heroAlt, vt } = Astro.props;
-const en = langOf(Astro.url) === 'en';
 ---
 <div class="bg-warm">
 <section class="wrap pt-14 pb-12 md:pt-[72px] md:pb-14">
-  <a href={en ? '/en/#work' : '/#praca'} class="hit t-meta mb-12 inline-flex items-center text-mute hover:text-ink md:mb-14"><span class="arrow-left mr-1.5 inline-flex"><Arrow dir="left" /></span>{en ? 'All work' : 'Všetky práce'}</a>
+  <a href="/#work" class="hit t-meta mb-12 inline-flex items-center text-mute hover:text-ink md:mb-14"><span class="arrow-left mr-1.5 inline-flex"><Arrow dir="left" /></span>All work</a>
   {kicker && <p class="lab mb-5">{kicker}</p>}
   <h1 class="m-0 mb-6 max-w-[1100px] t-display" set:html={title} />
   {intro && <p class="case-intro m-0 max-w-[720px] t-lead text-body [text-wrap:balance]" set:html={intro} />}

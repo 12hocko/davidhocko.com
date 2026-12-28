@@ -1,8 +1,8 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Img from '../../components/Img.astro';
-import Justified from '../../components/Justified.astro';
-import Row from '../../components/Row.astro';
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Justified from '../components/Justified.astro';
+import Row from '../components/Row.astro';
 
 const education = [
   ['2018 – 2020', 'Mgr. art. (Master’s) · Academy of Fine Arts and Design (VŠVU), Bratislava', 'Including an Erasmus semester at the Hungarian University of Fine Arts (MKE), Budapest, 2019'],
@@ -23,7 +23,7 @@ const skills: [string, [string, string][]][] = [
 <Base
   title="About · Dávid Hocko"
   description="Dávid Hocko, designer from Bratislava. Co-founder of ASANTE club, previously at Swiss Re and RTVS."
-  active="o-mne"
+  active="about"
 >
   <div class="bg-warm pb-14 md:pb-20">
   <section class="wrap pt-16 pb-10 md:pt-24 md:pb-12">
@@ -35,7 +35,7 @@ const skills: [string, [string, string][]][] = [
     <div class="grid items-center gap-x-12 gap-y-8 border-t border-line pt-8 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] md:pt-10">
       <Img id="about/portrait-grey" alt="Dávid Hocko in a grey jumper on a light background" sizes="(max-width: 768px) 100vw, 420px" class="md:order-2" eager />
       <div class="max-w-[680px] t-lead">
-        <p class="m-0 mb-5">Since 2023 I have been co-founder and brand manager of the cosmetics brand ASANTE club, sold at dm drogerie markt, Müller and the Slovak drugstore chain 101&nbsp;drogéria. I designed its identity and all of its packaging, and the range has since grown from 5 to 33 products. I also look after campaigns and copy.</p>
+        <p class="m-0 mb-5">Since 2023 I have been co-founder and brand manager of the cosmetics brand ASANTE club, sold at dm drogerie markt and Müller. I designed its identity and all of its packaging, and the range has since grown from 5 to 33 products. I also look after campaigns and copy.</p>
         <p class="m-0 mb-5">Before that, I designed internal communications for global teams at Swiss Re. We worked mostly in English, in two-week sprints. At RTVS (now STVR), the Slovak public broadcaster, I made graphics for the news.</p>
         <p class="m-0">I studied graphic design in Vienna and Prague and finished my master’s at the Academy of Fine Arts and Design in Bratislava in 2020. Today I work mainly in design, branding and marketing.</p>
       </div>

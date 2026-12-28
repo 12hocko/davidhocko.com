@@ -1,18 +1,16 @@
 ---
-import { langOf, cv } from '../i18n/lang';
 interface Props { big?: boolean }
 const { big = true } = Astro.props;
-const lang = langOf(Astro.url);
 ---
 <footer class="bg-warm mt-24 md:mt-28">
 <div class="wrap">
   {big && (
     <div class="row items-baseline pt-16 md:pt-20">
-      <p class="m-0 t-h3">{lang === 'en' ? 'Contact' : 'Kontakt'}</p>
+      <p class="m-0 t-h3">Contact</p>
       <div class="flex flex-wrap gap-x-10 gap-y-3 t-body pt-1">
         <a class="ulink" href="mailto:dav.hocko@gmail.com">dav.hocko@gmail.com</a>
         <a class="ulink" href="https://www.linkedin.com/in/davidhocko" rel="noopener">LinkedIn</a>
-        <a class="ulink" href={cv[lang]} target="_blank" rel="noopener">CV (PDF)</a>
+        <a class="ulink" href="/David-Hocko-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
         <a class="ulink whitespace-nowrap" href="tel:+421948778057">+421&nbsp;948&nbsp;778&nbsp;057</a>
       </div>
     </div>
